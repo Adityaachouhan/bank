@@ -1,0 +1,87 @@
+.cibil-check {
+  display: grid;
+  gap: 2.5rem;
+  background-color: #ffffff;
+  border-radius: 28px;
+  padding: 3rem 1.75rem;
+  box-shadow: 0 20px 60px rgba(15, 46, 88, 0.1);
+}
+
+.cibil-check__copy h2 {
+  margin: 0 0 1rem;
+  font-size: 1.75rem;
+  color: #142d52;
+}
+
+.cibil-check__copy p {
+  color: #4a5a72;
+  margin: 0 0 1.25rem;
+}
+
+.cibil-check__copy ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+  color: #1f2933;
+}
+
+.cibil-check__copy li::before {
+  content: '•';
+  color: #58a6ff;
+  margin-right: 0.5rem;
+}
+
+.cibil-check__form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.cibil-check__form label {
+  font-weight: 600;
+  color: #1f2933;
+}
+
+.cibil-check__form input {
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #d2dce9;
+  font-size: 1rem;
+}
+
+.cibil-check__form input:focus {
+  outline: none;
+  border-color: #58a6ff;
+  box-shadow: 0 0 0 2px rgba(88, 166, 255, 0.2);
+}
+
+.cibil-check__form button {
+  margin-top: 0.5rem;
+  padding: 1rem;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #3f7db7, #58a6ff);
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.cibil-check__form button:hover {
+  transform: translateY(-2px);
+}
+
+.cibil-check__note {
+  font-size: 0.85rem;
+  color: #6c7b90;
+}
+
+@media (min-width: 992px) {
+  .cibil-check {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 3.5rem;
+  }
+}
+

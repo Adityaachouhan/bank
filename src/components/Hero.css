@@ -1,0 +1,135 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #16325b, #21497e);
+  color: #ffffff;
+  padding: 4rem 1.5rem;
+  border-radius: 28px;
+  margin-top: 2rem;
+}
+
+.hero__content {
+  max-width: 540px;
+  text-align: center;
+}
+
+.hero__content h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero__content p {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.hero__actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.hero__primary,
+.hero__secondary {
+  padding: 0.9rem 1.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero__primary {
+  background-color: #58a6ff;
+  color: #0b1d3c;
+  box-shadow: 0 12px 20px rgba(88, 166, 255, 0.35);
+}
+
+.hero__primary:hover {
+  transform: translateY(-2px);
+}
+
+.hero__secondary {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+}
+
+.hero__secondary:hover {
+  transform: translateY(-2px);
+}
+
+.hero__visual {
+  width: 100%;
+  max-width: 360px;
+  display: grid;
+  gap: 1.5rem;
+  justify-items: center;
+}
+
+.hero__visual img {
+  width: 100%;
+  height: auto;
+}
+
+.hero__card {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 1.5rem;
+  backdrop-filter: blur(12px);
+}
+
+.hero__card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.hero__card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.hero__card li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.hero__card strong {
+  font-size: 1.1rem;
+}
+
+.hero__card span {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.85rem;
+}
+
+@media (min-width: 992px) {
+  .hero {
+    padding: 5rem 3rem;
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .hero__content {
+    text-align: left;
+  }
+
+  .hero__actions {
+    justify-content: flex-start;
+  }
+
+  .hero__visual {
+    justify-items: flex-end;
+  }
+}
+

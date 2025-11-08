@@ -1,0 +1,24 @@
+.contact-page {
+  display: grid;
+  gap: 3rem;
+  padding-top: 2rem;
+}
+
+.contact-page__intro {
+  background-color: #ffffff;
+  border-radius: 28px;
+  padding: 2.5rem 1.75rem;
+  box-shadow: 0 18px 45px rgba(23, 43, 77, 0.08);
+}
+
+.contact-page__intro h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #142d52;
+}
+
+.contact-page__intro p {
+  margin-top: 0.75rem;
+  color: #4a5a72;
+}
+

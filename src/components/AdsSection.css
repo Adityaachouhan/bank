@@ -1,0 +1,67 @@
+.ads {
+  background-color: #0b1d3c;
+  color: #ffffff;
+  border-radius: 28px;
+  padding: 3rem 1.75rem;
+  display: grid;
+  gap: 2rem;
+}
+
+.ads__header span {
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  color: #9dd4ff;
+}
+
+.ads__header h2 {
+  margin: 0.5rem 0 0;
+  font-size: 1.75rem;
+}
+
+.ads__grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.ads__card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  justify-content: space-between;
+}
+
+.ads__card h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+}
+
+.ads__card p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.ads__card button {
+  align-self: flex-start;
+  border: none;
+  border-radius: 999px;
+  padding: 0.75rem 1.5rem;
+  background-color: #58a6ff;
+  color: #0b1d3c;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ads__card button:hover {
+  transform: translateY(-2px);
+}
+
+@media (min-width: 992px) {
+  .ads__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+

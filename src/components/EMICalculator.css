@@ -1,0 +1,119 @@
+.emi-calculator {
+  background-color: #ffffff;
+  border-radius: 28px;
+  padding: 3rem 1.75rem;
+  box-shadow: 0 20px 60px rgba(15, 46, 88, 0.08);
+  display: grid;
+  gap: 2.5rem;
+}
+
+.emi-calculator header h2 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: #142d52;
+}
+
+.emi-calculator header p {
+  margin: 0.75rem 0 0;
+  color: #4a5a72;
+}
+
+.emi-calculator__layout {
+  display: grid;
+  gap: 2rem;
+}
+
+.emi-calculator__form {
+  display: grid;
+  gap: 1rem;
+}
+
+.emi-calculator__form label {
+  font-weight: 600;
+  color: #1f2933;
+}
+
+.emi-calculator__form input {
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  border: 1px solid #d2dce9;
+  font-size: 1rem;
+}
+
+.emi-calculator__form input:focus {
+  outline: none;
+  border-color: #58a6ff;
+  box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.2);
+}
+
+.emi-calculator__summary {
+  display: grid;
+  gap: 1rem;
+  background: linear-gradient(135deg, #16325b, #2762b5);
+  color: #ffffff;
+  border-radius: 24px;
+  padding: 2rem;
+}
+
+.emi-calculator__summary span {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.emi-calculator__summary strong {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.emi-calculator__breakdown {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.emi-calculator__breakdown h3 {
+  margin: 0;
+  font-size: 1.35rem;
+  color: #16325b;
+}
+
+.emi-calculator__table {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.emi-calculator__row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  background-color: #f3f6fb;
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  font-size: 0.95rem;
+}
+
+.emi-calculator__row--head {
+  background: none;
+  color: #6c7b90;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.emi-calculator__row--note {
+  background: none;
+}
+
+.emi-calculator__row--note span {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #6c7b90;
+  font-size: 0.85rem;
+}
+
+@media (min-width: 992px) {
+  .emi-calculator__layout {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
+

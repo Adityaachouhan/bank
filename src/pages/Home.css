@@ -1,0 +1,12 @@
+.home-page {
+  display: grid;
+  gap: 3rem;
+  padding-top: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .home-page {
+    gap: 3.5rem;
+  }
+}
+
